@@ -21,7 +21,8 @@ export default function Home() {
             .
           </li>
           <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
+            This is our Blog Application where we will be using the new
+            features of Next.js 15
           </li>
         </ol>
 
